@@ -26,13 +26,14 @@ body{
      /* overflow:hidden so that scroll bars is not shown by default */
     overflow: hidden;
     border: 1px solid red;
+    background-color:rgb(213, 245, 255);
 }
-.container{
+.progress-container{
     display: flex;
     /* gap is the space between the items in flexbox */
     
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     margin-left: 100px;
     position: relative;
     /* gap: 30px; */
