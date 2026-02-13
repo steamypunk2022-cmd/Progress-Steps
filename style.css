@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ /* * means universal selector selects everything  */
+
+* { 
+/* box size:border box makes it when we add any padding or any border it doesnt affect width brad does this in every project */
+    box-sizing: border-box;
+    
+    
+    
+    
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    /* get rid of margin and padding of body brad does this in every project  */
+    margin: 0;
+    padding: 0;
+    /* height: 100vh body takes entire height of the browser viewport and body by default takes entire width of viewport :) */
+    height:100vh;
+    display: flex;
+    /* flex direction column align items aligns stuff horizontally and vice versa */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     /* overflow:hidden so that scroll bars is not shown by default */
+    overflow: hidden;
+    border: 1px solid red;
+}
+.container{
+    display: flex;
+    /* gap is the space between the items in flexbox */
+    
+    align-items: center;
+    justify-content: center;
+    margin-left: 100px;
+    position: relative;
+    /* gap: 30px; */
+}
+.ball{
+   
+    height:25px;
+    width:25px;
+    border-radius: 100%;
+    border : 1px solid grey;
+    text-align: center;
+    margin-right: 100px;
+}
+.line2{
+    height: 5px;
+    width: 100px;
+    background-color: grey;
+    position: absolute;
+    top:10px;
+    left:25px;
+}
+.line3{
+    height: 5px;
+    width: 100px;
+    background-color: grey;
+    position: absolute;
+    top:10px;
+    left:150px;
+} 
+.line4{
+    height: 5px;
+    width: 100px;
+    background-color: grey;
+    position: absolute;
+    top:10px;
+    left:275px;
+}
+
+
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    margin-top: 40px;
+    
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    height: 40px;
+    width: 100px;
+    background-color: grey;
+    color: white;
+    cursor: pointer;
+    
+}
+.ball.active{
+    border: 5px solid blue;
+    transition: border 0.3s ease-in;
+}
+
+.line.active {
+    background-color: blue;
+    transition :background-color 0.3s ease-in;
+}
+
+button.active{
+    background-color: blue;
+    transition: background-color 0.5s ease-in-out;
+}
